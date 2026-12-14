@@ -5,36 +5,45 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="css/style.css">
-    <!-- Font awesome cdn -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-</head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer"></head>
 <body>
     <!-- Site com templates de elementos de game design simples em html, css e js - Apenas Estudo -->
+    
     <!-- <header>
         <h1>Área de Dicas de Game Design</h1>
     </header> -->
 
     <main>
         <section class="grid-container">
-            <!-- Aqui deve ser um grid responsivo que se ajuste conforme adicione ao código áreas novas -->
 
             <!-- Area 1 -->
             <section class="grid-item grid-item--wide">
-                <h2>Stamina</h2>
-
+                <h2>Stamina <i class="fa-solid fa-person-running"></i></h2>
                 <section class="grid-item-content">
-                    <!-- Aqui fica o conteúdo real, a barra de stamina funcionando ao apertar a tecla "Shift" -->
-                    <div class="stamina-bar">
-                        <div class="stamina-fill"></div>
-                    </div>
 
-                    <button id="stamina-button">Shift</button>
+                    <div class="stamina-container">
+                        <div class="stamina-bar">
+                            <div class="stamina-fill"></div>
+                        </div>
+                        <div class="stamina-variables">
+                            <ul>
+                                <li>Stamina: 100</li>
+                                <li>Velocidade: 5</li>
+                                <li>Andando: True</li>
+                                <li>Correndo: False</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <button class="stamina-button" id="staminaBtn">Shift</button>
                     <p>Pressione a tecla "Shift" para usar a stamina.</p>
                 </section>
             </section>
 
+
         </section>
     </main>
 
+    <script src="js/script.js"></script>
 </body>
 </html>

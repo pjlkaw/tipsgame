@@ -3,7 +3,8 @@
     --color-primary: #0383a3;
     --color-secondary: #334155;
     --color-accent: #ffce00;
-    --color-accent-hover: #22c55e;
+    --color-accent-muted: #ffcc00fd;
+    --color-accent-hover: #c56b22;
 
     --color-background: #00a9d5;
     --color-surface: #111111;
@@ -36,7 +37,6 @@ header h1 {
 }
 
 main {
-    width: min(72rem, 100%);
     margin: 0 auto;
     padding: 1.5rem 1rem;
 }
@@ -66,47 +66,71 @@ main {
     min-height: 18rem;
 }
 
-.grid-item h2 {
-    margin-bottom: 1rem;
-    font-size: 1.25rem;
-
-}
-
 .grid-item-content {
     display: grid;
     gap: 1rem;
 }
 
-.grid-item-content p {
-    color: var(--color-text-muted);
-}
-
-.grid-item-content button {
-    border: 0;
-    border-radius: 0.5rem;
-    background-color: var(--color-accent);
-    color: var(--color-primary);
-    cursor: pointer;
-    transition: background-color 0.2s ease;
-}
-
-.grid-item-content button:hover {
-    background-color: var(--color-accent-hover);
-}
-
 /*  =========  */
+
+.grid-item h2 {
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-underline-offset: 10px;
+}
+
+/* ==================== Stamina ===================== */
+
+.stamina-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    align-items: center;
+}
 
 .stamina-bar {
     height: 1rem;
+    width: 100%;
     overflow: hidden;
-    border-radius: 200px; 
+    border-radius: 999px;
     background-color: var(--color-secondary);
 }
 
 .stamina-fill {
-    width: 70%;
+    width: 90%;
     height: 100%;
-    background-color: var(--color-accent);
+    border-radius: inherit;
+    background-color: #fff;
     transition: width 0.25s ease;
+}
+
+.stamina-variables{
+    border-right: 1px solid var(--color-border);
+    border-left: 1px solid var(--color-border);
+    padding: 0.5rem;
+}
+
+.stamina-variables, .stamina-variables li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    list-style: none;
+}
+
+.stamina-button, button {
+    border: 0;
+    padding: 10px;
+    width: 15%;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: var(--color-accent);
+    transition: all 200ms ease-in-out;
+} .stamina-button:hover{
+    transform: scale(1.070);
+} .stamina-button:active {
+    transform: scale(0.95);
+    background-color: var(--color-accent-hover);
 }
 
