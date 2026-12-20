@@ -81,6 +81,27 @@ main {
     text-underline-offset: 10px;
 }
 
+.code-button-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1rem;
+}
+
+.code-button {
+    border: 0;
+    padding: 10px;
+    width: 15%;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: var(--color-accent);
+    transition: all 200ms ease-in-out;
+} .code-button:hover{
+    transform: scale(1.070);
+} .code-button:active {
+    transform: scale(0.95);
+    background-color: var(--color-accent-hover);
+}
+
 /* ==================== Stamina ===================== */
 
 .stamina-container{
