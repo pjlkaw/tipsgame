@@ -32,7 +32,6 @@ export function stamina() {
                 staminaValue -= 1
             }
         }, 50)
-        
     }
 
     let rechargingTime = 0;
